@@ -9,5 +9,34 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-230306-CFA3-EuclideanRamseyExceptionalThreeQuarters",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "In every positive dimension, a two-coloring avoids both red unit triples and blue twenty-one-term progressions of spacing $\\sqrt3/2$.",
+          "title": "Twenty-one-term avoidance at squared ratio three quarters",
+          "value": "Twenty-one-term avoidance at squared ratio three quarters."
+        },
+        "zh": {
+          "statement": "在每个正维数中，存在双色着色，同时避开红色单位间距三项数列和蓝色间距 $\\sqrt3/2$ 的二十一项数列。",
+          "title": "平方比为四分之三时的二十一项规避",
+          "value": "平方比为四分之三时的二十一项规避。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Hei Chun Leung",
+          "Chi Hoi Yip"
+        ],
+        "locator": "Section 3.3, squared ratio three quarters, page 8",
+        "path": "README.md",
+        "prior_credit": "The cited paper states the question at this ratio.",
+        "revision": "94a9590dbf39ebd920eb97d45985439e1f562595",
+        "sha256": "08ab9951fa0c2384eb668425552de9b75d9992b2d4eff203f8406a74bd223692"
+      },
+      "state": "preparing",
+      "target_digest": "851527c1e8aced99ff60a05c33bd095096a81abb457fce7467d853471efd5a1b"
+    }
+  }
 }
