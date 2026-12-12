@@ -24,6 +24,30 @@
           "value": "平方比为四分之三时的二十一项规避。"
         }
       },
+      "review": {
+        "boundary_cases": "Check positive dimensions and lengths and the endpoints included by each exact source definition.",
+        "correspondence": {
+          "conclusion": "In every positive dimension, a two-coloring avoids both red unit triples and blue twenty-one-term progressions of spacing $\\sqrt3/2$.",
+          "correspondence": "The frozen target is the closed declaration ramseyExceptionalThreeQuarters.",
+          "definitions": "Progressions are indexed by their finite length. Squared spacings and circular gaps are those in the cited section.",
+          "hypotheses": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+          "reviewer": "site-review-mJ3nfxGTcVHP-ULnyZTmUf1Xp4Xb7W7pXs_YVEfJpe4",
+          "scope": "Section 3.3, squared ratio three quarters, page 8",
+          "source_statement": "The argument leaves open the four cases $\\alpha^{2}\\in\\left\\{\\frac{1}{4},\\frac{1}{9},\\frac{2}{15},\\frac{3}{4}\\right\\}.$ It remains open whether the $21$ -term conclusion holds for these ratios. The finite verification tests only the specified family of colorings and intervals, and does not establish that these four ratios are exceptional."
+        },
+        "dependencies": "The admitted Mathlib real, finite-set and Euclidean-space definitions.",
+        "domains": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+        "evidence": {
+          "audit_sha256": "ed875f19cd9c0d7b42f7750ff2df8f338a2c6d7b6dd8787c5c7222d5a38dd259",
+          "owner_pull_request": 1,
+          "proposal_sha256": "aad9e633e2ab1fea376883adfe5096a83e62e9bcd24a8ce8c65d8d053e5fbf91"
+        },
+        "nonvacuity": "The paper specifies nonempty input ranges for the displayed proposition.",
+        "preparer": "site-publication-94a9590dbf39ebd920eb97d45985439e1f562595",
+        "reviewer": "site-review-mJ3nfxGTcVHP-ULnyZTmUf1Xp4Xb7W7pXs_YVEfJpe4",
+        "source_sha256": "08ab9951fa0c2384eb668425552de9b75d9992b2d4eff203f8406a74bd223692",
+        "target_digest": "851527c1e8aced99ff60a05c33bd095096a81abb457fce7467d853471efd5a1b"
+      },
       "source": {
         "authors": [
           "Hei Chun Leung",
@@ -35,7 +59,7 @@
         "revision": "94a9590dbf39ebd920eb97d45985439e1f562595",
         "sha256": "08ab9951fa0c2384eb668425552de9b75d9992b2d4eff203f8406a74bd223692"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "851527c1e8aced99ff60a05c33bd095096a81abb457fce7467d853471efd5a1b"
     }
   }
