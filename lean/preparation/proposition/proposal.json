@@ -1,0 +1,76 @@
+{
+  "clauses": [
+    {
+      "excerpt": "The argument leaves open the four cases $\\alpha^{2}\\in\\left\\{\\frac{1}{4},\\frac{1}{9},\\frac{2}{15},\\frac{3}{4}\\right\\}.$ It remains open whether the $21$ -term conclusion holds for these ratios. The finite verification tests only the specified family of colorings and intervals, and does not establish that these four ratios are exceptional.",
+      "id": "source-claim",
+      "lean_fragment": "def ramseyExceptionalThreeQuarters : Prop := euclideanRamseyAvoidance 3 21 (Real.sqrt 3 / 2)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-94a9590dbf39ebd920eb97d45985439e1f562595",
+  "reading": {
+    "en": {
+      "contribution": "The proposition freezes the stated conclusion and its applicable range.",
+      "credit": "The cited paper states the question at this ratio.",
+      "motivation": "Twenty-one-term avoidance at squared ratio three quarters.",
+      "statement": "In every positive dimension, a two-coloring avoids both red unit triples and blue twenty-one-term progressions of spacing $\\sqrt3/2$.",
+      "title": "Twenty-one-term avoidance at squared ratio three quarters"
+    },
+    "zh": {
+      "contribution": "固定原文结论及其适用范围。",
+      "credit": "原论文在所列位置提出这一比值的特例。",
+      "motivation": "平方比为四分之三时的二十一项规避。",
+      "statement": "在每个正维数中，存在双色着色，同时避开红色单位间距三项数列和蓝色间距 $\\sqrt3/2$ 的二十一项数列。",
+      "title": "平方比为四分之三时的二十一项规避"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-230306-CFA3-EuclideanRamseyExceptionalThreeQuarters",
+  "review_scope": {
+    "boundary_cases": "Check positive dimensions and lengths and the endpoints included by each exact source definition.",
+    "correspondence": {
+      "conclusion": "In every positive dimension, a two-coloring avoids both red unit triples and blue twenty-one-term progressions of spacing $\\sqrt3/2$.",
+      "correspondence": "The frozen target is the closed declaration ramseyExceptionalThreeQuarters.",
+      "definitions": "Progressions are indexed by their finite length. Squared spacings and circular gaps are those in the cited section.",
+      "hypotheses": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+      "reviewer": "site-review-mJ3nfxGTcVHP-ULnyZTmUf1Xp4Xb7W7pXs_YVEfJpe4",
+      "scope": "Section 3.3, squared ratio three quarters, page 8",
+      "source_statement": "The argument leaves open the four cases $\\alpha^{2}\\in\\left\\{\\frac{1}{4},\\frac{1}{9},\\frac{2}{15},\\frac{3}{4}\\right\\}.$ It remains open whether the $21$ -term conclusion holds for these ratios. The finite verification tests only the specified family of colorings and intervals, and does not establish that these four ratios are exceptional."
+    },
+    "dependencies": "The admitted Mathlib real, finite-set and Euclidean-space definitions.",
+    "domains": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+    "nonvacuity": "The paper specifies nonempty input ranges for the displayed proposition.",
+    "preparer": "site-publication-94a9590dbf39ebd920eb97d45985439e1f562595",
+    "reviewer": "site-review-mJ3nfxGTcVHP-ULnyZTmUf1Xp4Xb7W7pXs_YVEfJpe4",
+    "source_sha256": "08ab9951fa0c2384eb668425552de9b75d9992b2d4eff203f8406a74bd223692",
+    "target_digest": "851527c1e8aced99ff60a05c33bd095096a81abb457fce7467d853471efd5a1b"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Hei Chun Leung",
+      "Chi Hoi Yip"
+    ],
+    "locator": "Section 3.3, squared ratio three quarters, page 8",
+    "path": "README.md",
+    "prior_credit": "The cited paper states the question at this ratio.",
+    "revision": "94a9590dbf39ebd920eb97d45985439e1f562595",
+    "sha256": "08ab9951fa0c2384eb668425552de9b75d9992b2d4eff203f8406a74bd223692"
+  },
+  "source_digest": "08ab9951fa0c2384eb668425552de9b75d9992b2d4eff203f8406a74bd223692",
+  "sources": {
+    "README.md": {
+      "sha256": "08ab9951fa0c2384eb668425552de9b75d9992b2d4eff203f8406a74bd223692"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef euclideanRamseyAvoidance (redLength blueLength : ℕ) (blueSpacing : ℝ) : Prop :=\n  ∀ n : ℕ, 0 < n →\n    ∃ color : EuclideanSpace ℝ (Fin n) → Bool,\n      (∀ a d, ‖d‖ = 1 → ∃ j : Fin redLength, color (a + j.val • d) = false) ∧\n      (∀ a d, ‖d‖ = blueSpacing → ∃ j : Fin blueLength, color (a + j.val • d) = true)\n\ndef ramseyExceptionalThreeQuarters : Prop := euclideanRamseyAvoidance 3 21 (Real.sqrt 3 / 2)\n\ndef wishpool_target_prop : Prop :=\n  ramseyExceptionalThreeQuarters\n",
+    "state": "preparing",
+    "target_digest": "851527c1e8aced99ff60a05c33bd095096a81abb457fce7467d853471efd5a1b"
+  },
+  "target_id": "proposition"
+}

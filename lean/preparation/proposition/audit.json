@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The smallest positive dimension remains in scope. The claim applies to exactly the given ratio and avoids a limiting argument.",
+      "clause": "source-claim",
+      "conclusion": "The target directly asks for avoidance at the fourth exceptional ratio of Theorem 1.3 in every positive dimension.",
+      "definitions": "The blue step length is the square root of three divided by two. Avoidance is again represented by a point of the opposite color.",
+      "dependencies": "Real.sqrt and real division select the spacing, and the Boolean coloring quantifies the whole Euclidean space.",
+      "hypotheses": "The squared ratio is fixed through its positive square root, the red norm is one, and no further hypothesis restricts the class of colorings.",
+      "nonvacuity": "Both unit and square-root-scaled coordinate directions are available in dimension one, so the restrictions have content.",
+      "quantifiers": "The coloring may depend on the positive dimension. All length-three red and length-twenty-one blue progressions at the respective steps are checked.",
+      "scope_and_credit": "Leung and Yip record this case as open after the four explicit 21-term constructions. The dated source is cited.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "aad9e633e2ab1fea376883adfe5096a83e62e9bcd24a8ce8c65d8d053e5fbf91",
+  "repository": "lean4human/L4H-20261212-230306-CFA3-EuclideanRamseyExceptionalThreeQuarters",
+  "reviewer_operation": "site-review-mJ3nfxGTcVHP-ULnyZTmUf1Xp4Xb7W7pXs_YVEfJpe4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Page 8 gives three quarters as the last open squared ratio. The target's spacing is the square root of three divided by two and its square is the stated value.",
+  "source_digest": "08ab9951fa0c2384eb668425552de9b75d9992b2d4eff203f8406a74bd223692",
+  "target_id": "proposition"
+}
